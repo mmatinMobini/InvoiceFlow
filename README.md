@@ -2,7 +2,9 @@
 
 > A modern, premium invoice management SaaS frontend — built as a complete, client-side single-page application.
 
-![InvoiceFlow Preview](https://img.shields.io/badge/Preview-Live%20Demo-brightgreen)
+**Live demo:** https://mmatinmobini.github.io/InvoiceFlow/
+
+[![InvoiceFlow Preview](https://img.shields.io/badge/Preview-Live%20Demo-brightgreen)](https://mmatinmobini.github.io/InvoiceFlow/)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue)
 ![React](https://img.shields.io/badge/React-18.3-61dafb)
 ![Vite](https://img.shields.io/badge/Vite-5.4-646cff)
