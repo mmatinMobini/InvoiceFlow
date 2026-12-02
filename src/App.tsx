@@ -27,7 +27,7 @@ export default function App() {
     <ErrorBoundary>
       <ThemeProvider>
         <TooltipProvider delayDuration={200}>
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
             <AppRoutes />
             <ThemedToaster />
           </BrowserRouter>
